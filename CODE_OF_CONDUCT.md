@@ -1,106 +1,102 @@
-# 📜 Code of Conduct
+# Contributor Covenant Code of Conduct
 
-**Last Updated:** 28 June 2026
+<div align="center">
 
----
+[![Code of Conduct](https://img.shields.io/badge/Code_of_Conduct-v2.1-blue?style=for-the-badge)](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor_Covenant-Adopted-brightgreen?style=for-the-badge)](https://www.contributor-covenant.org)
+[![OSCC](https://img.shields.io/badge/OSCC-Community-blueviolet?style=for-the-badge)](https://github.com/Odisha-Students-Code-Community)
 
-## 🤝 Our Pledge
+</div>
 
-We as members, contributors, and leaders pledge to make participation in our community a **harassment-free experience for everyone**, regardless of:
+## Our Pledge
 
-- 🔞 Age
-- 📏 Body size
-- ♿ Visible or invisible disability
-- 🌍 Ethnicity
-- ⚧ Sex characteristics, gender identity, and expression
-- 🎓 Level of experience or education
-- 💳 Socio-economic status
-- 🏳️ Nationality
-- 👤 Personal appearance
-- 🧬 Race
-- 📿 Religion
-- 🌈 Sexual identity and orientation
+We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
-We pledge to act in ways that foster an **open, welcoming, diverse, inclusive, and healthy** community.
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
 ---
 
-## ✨ Our Standards
+## Our Standards
 
-### ✅ Positive Behaviors
+Examples of behavior that contributes to a positive environment for our community include:
 
-- ❤️ Demonstrating empathy and kindness
-- 🤝 Respecting differing opinions and experiences
-- 💬 Giving and accepting constructive feedback gracefully
-- 💡 Accepting responsibility and learning from mistakes
-- 🌟 Focusing on what's best for the community
+- Demonstrating empathy and kindness toward other people
+- Being respectful of differing opinions, viewpoints, and experiences
+- Giving and gracefully accepting constructive feedback
+- Accepting responsibility and apologizing to those affected by our mistakes, and learning from the experience
+- Focusing on what is best not just for us as individuals, but for the overall community
 
-### ❌ Unacceptable Behaviors
+Examples of unacceptable behavior include:
 
-- 🔞 Sexualized language, imagery, or unwelcome advances
-- 🚫 Trolling, insults, or personal/political attacks
-- ⚠️ Harassment (public or private)
-- 🔒 Publishing private information without permission
-- 💼 Any behavior inappropriate in a professional setting
-
----
-
-## 🛡️ Enforcement Responsibilities
-
-Community leaders are responsible for:
-
-- ⚖️ Clarifying and enforcing standards
-- 👤 Taking fair corrective actions
-- 📝 Editing or removing contributions misaligned with this Code
-- 📢 Communicating moderation decisions transparently
+- The use of sexualized language or imagery, and sexual attention or advances of any kind
+- Trolling, insulting or derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing others' private information, such as a physical or email address, without their explicit permission
+- Other conduct which could reasonably be considered inappropriate in a professional or student learning setting
 
 ---
 
-## 🌐 Scope
+## Enforcement Responsibilities
 
-This Code applies:
+Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.
 
-- In **all community spaces** (online and offline)
-- When representing the community officially (e.g., email, social media, events)
-
----
-
-## ⚖️ Enforcement
-
-To report violations, contact the **OSCC Core Maintainers** at 📧 **[oscc.community@gmail.com](mailto:oscc.community@gmail.com)**.
-
-We will:
-
-- 🔍 Review and investigate promptly
-- 🔒 Respect the reporter's privacy and security
+Community leaders have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct, and will communicate reasons for moderation decisions when appropriate.
 
 ---
 
-## 📋 Enforcement Guidelines
+## Scope
 
-### 1. ⚠️ Correction
-
-- **Impact:** Inappropriate or unprofessional behavior
-- **Consequence:** Private warning with clarity and explanation; a public apology may be requested
-
-### 2. 🚫 Warning
-
-- **Impact:** Single or series of violations
-- **Consequence:** Formal warning and restricted interaction; further violations may result in a ban
-
-### 3. ⏳ Temporary Ban
-
-- **Impact:** Serious or sustained violations
-- **Consequence:** Temporary removal from all interactions; further breaches may lead to a permanent ban
-
-### 4. ❌ Permanent Ban
-
-- **Impact:** Repeated or severe violations (e.g., harassment or hate speech)
-- **Consequence:** Permanent exclusion from the community
+This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public spaces. Examples include using an official email address, posting via an official community account, or acting as an appointed representative at an online or offline event.
 
 ---
 
-## ✏️ Attribution
+## Enforcement
 
-This Code of Conduct is adapted from the **Contributor Covenant**, version 2.1.
-✨ *For more details, visit [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).*
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at **[oscc.community@gmail.com](mailto:oscc.community@gmail.com)**. All complaints will be reviewed and investigated promptly and fairly.
+
+All community leaders are obligated to respect the privacy and security of the reporter of any incident.
+
+---
+
+## Enforcement Guidelines
+
+Community leaders will follow these Community Impact Guidelines in determining the consequences for any action they deem in violation of this Code of Conduct:
+
+### 1. Correction
+**Community Impact:** Use of inappropriate language or other behavior deemed unprofessional or unwelcome in the community.  
+**Consequence:** A private, written warning from community leaders, providing clarity around the nature of the violation and an explanation of why the behavior was inappropriate. A public apology may be requested.
+
+### 2. Warning
+**Community Impact:** A violation through a single incident or series of actions.  
+**Consequence:** A warning with consequences for continued behavior. No interaction with the people involved for a specified period of time. Violating these terms may lead to a temporary or permanent ban.
+
+### 3. Temporary Ban
+**Community Impact:** A serious violation of community standards, including sustained inappropriate behavior.  
+**Consequence:** A temporary ban from any sort of interaction or public communication with the community for a specified period of time. Violating these terms may lead to a permanent ban.
+
+### 4. Permanent Ban
+**Community Impact:** Demonstrating a pattern of violation of community standards, including sustained inappropriate behavior, harassment of an individual, or aggression toward or disparagement of classes of individuals.  
+**Consequence:** A permanent ban from any sort of public interaction within the community.
+
+---
+
+## Attribution
+
+This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 2.1, available at [contributor-covenant.org/version/2/1/code_of_conduct.html][v2.1].
+
+Community Impact Guidelines were inspired by [Mozilla's code of conduct enforcement ladder][Mozilla CoC]. For answers to common questions, see the [FAQ][FAQ].
+
+[homepage]: https://www.contributor-covenant.org
+[v2.1]: https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
+[Mozilla CoC]: https://github.com/mozilla/diversity
+[FAQ]: https://www.contributor-covenant.org/faq
+
+---
+
+<div align="center">
+
+**Made with ❤️ by the Odisha Students Code Community**
+
+© 2026 Odisha Students Code Community (OSCC)
+
+</div>
