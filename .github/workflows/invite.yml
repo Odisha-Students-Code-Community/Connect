@@ -27,7 +27,7 @@ jobs:
           github-token: ${{ secrets.ORG_ADMIN_TOKEN }}
           script: |
             const org = 'Odisha-Students-Code-Community';
-            const defaultTeam = 'contributors';
+            const defaultTeam = 'members';
             const minAccountAgeDays = 7;
             const username = context.payload.issue.user.login;
             const issueNumber = context.issue.number;
@@ -113,7 +113,7 @@ jobs:
                 role: 'member'
               });
 
-              // 4. Add member to the default contributors team
+              // 4. Add member to the default members team
               let teamAdded = false;
               try {
                 await github.rest.teams.addOrUpdateMembershipForUserInOrg({

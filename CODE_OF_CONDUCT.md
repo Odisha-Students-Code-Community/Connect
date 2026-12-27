@@ -67,7 +67,7 @@ This Code applies:
 
 ## ⚖️ Enforcement
 
-To report violations, contact the **OSCC Core Maintainers** at 📧 **[Email]**.
+To report violations, contact the **OSCC Core Maintainers** at 📧 **[oscc.community@gmail.com](mailto:oscc.community@gmail.com)**.
 
 We will:
 
@@ -102,5 +102,5 @@ We will:
 
 ## ✏️ Attribution
 
-This Code of Conduct is adapted from the **Contributor Covenant**, version 2.0.
-✨ *For more details, visit [Contributor Covenant](https://www.contributor-covenant.org/version/2/0/code_of_conduct/).*
+This Code of Conduct is adapted from the **Contributor Covenant**, version 2.1.
+✨ *For more details, visit [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).*

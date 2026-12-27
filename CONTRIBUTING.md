@@ -22,7 +22,13 @@ If you have questions about the organization, find bugs in the auto-invite workf
 3. Validate any edited YAML files under `.github/` before pushing.
 4. Open a **Pull Request** describing what changed and why.
 
-> **Note:** `main` is branch-protected and requires **1 approving review** before merging.
+> **Note:** `main` is branch-protected and requires **1 approving review** from `@Odisha-Students-Code-Community/core-maintainers` before merging.
+
+## 🏅 Earning the `contributors` Role
+
+All new joiners start in the **`members`** team. Once an org member gets their **first pull request merged**, they stay in `members` and are promoted to the **`contributors`** team.
+
+Have questions? Start a thread in [GitHub Discussions](https://github.com/Odisha-Students-Code-Community/.github/discussions) or email us at [oscc.community@gmail.com](mailto:oscc.community@gmail.com).
 
 ---
 

@@ -19,7 +19,7 @@ OSCC Connect uses **GitHub IssueOps Automation** to onboard students cleanly and
 
 1. **Submit Invitation Issue:** Open an issue using the [Community Invitation Template](https://github.com/Odisha-Students-Code-Community/Connect/issues/new?template=invitation.yml) and agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 2. **Automated Processing:** Our GitHub Actions workflow checks your account age:
-   - Accounts **≥ 7 days old** are invited automatically to `Odisha-Students-Code-Community` and added to the `contributors` team.
+   - Accounts **≥ 7 days old** are invited automatically to `Odisha-Students-Code-Community` and added to the `members` team.
    - Accounts **< 7 days old** are labeled `needs-review` and stay open until a maintainer adds the `approved` label.
 3. **Accept Invitation:** Check your notifications or visit [github.com/orgs/Odisha-Students-Code-Community/invitation](https://github.com/orgs/Odisha-Students-Code-Community/invitation) to accept.
 4. **Make Membership Public:** Visit the [OSCC People Directory](https://github.com/orgs/Odisha-Students-Code-Community/people), search your username, and change the dropdown from **Private** to **Public** to display the OSCC badge on your GitHub profile.
@@ -27,7 +27,7 @@ OSCC Connect uses **GitHub IssueOps Automation** to onboard students cleanly and
 ```mermaid
 flowchart LR
     A["Open Invitation Issue"] --> B{"Account ≥ 7 days old?"}
-    B -->|Yes| C["Send Org Invite + Add to contributors"]
+    B -->|Yes| C["Send Org Invite + Add to members"]
     B -->|No| D["Add needs-review label"]
     D --> E["Maintainer adds approved label"]
     E --> C
@@ -48,11 +48,27 @@ flowchart LR
 
 ---
 
+## 👥 Organization Roles & Progression
+
+Every new member starts in **`members`** with `read` access across public OSCC repositories (member repo creation is disabled).
+
+| Role | Team Slug | Access | How It's Earned |
+| :--- | :--- | :---: | :--- |
+| **Core Maintainers** | `core-maintainers` | `maintain` | Core org stewards who review PRs and manage automation |
+| **Campus Leads** | `campus-leads` | `read` | Student representatives leading OSCC at their college |
+| **Patrons** | `patrons` | `read` | Sponsors and supporters backing OSCC initiatives |
+| **Contributors** | `contributors` | `read` | Earned automatically by org members on their first merged PR (while staying in `members`) |
+| **Members** | `members` | `read` | Default entry role after joining through OSCC Connect |
+
+---
+
 ## 🌐 Official Resources
 
 - 🌐 **Official Website:** [odisha-students-code-community.github.io](https://odisha-students-code-community.github.io/)
 - 📦 **Website Codebase:** [Odisha-Students-Code-Community.github.io](https://github.com/Odisha-Students-Code-Community/Odisha-Students-Code-Community.github.io)
-- 🦋 **Bluesky:** [@oscc.bsky.social](https://bsky.app/profile/oscc.bsky.social)
+- 💬 **Community Discussions:** [GitHub Discussions](https://github.com/Odisha-Students-Code-Community/.github/discussions)
+- 🏢 **GitHub Organization:** [Odisha-Students-Code-Community](https://github.com/Odisha-Students-Code-Community)
+- 📧 **Email:** [oscc.community@gmail.com](mailto:oscc.community@gmail.com)
 - 💼 **LinkedIn:** [OSCC Community](https://www.linkedin.com/company/odisha-students-code-community/)
 
 ---

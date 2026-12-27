@@ -35,4 +35,4 @@ body:
     attributes:
       value: |
         Welcome to **Odisha Students Code Community (OSCC)** ❤️!
-        Once you submit this issue, our bot will send an invitation to your GitHub account (and add you to the `contributors` team) and close this issue. Brand-new GitHub accounts (< 7 days old) are briefly reviewed by a maintainer first.
+        Once you submit this issue, our bot will send an invitation to your GitHub account (and add you to the `members` team) and close this issue. Brand-new GitHub accounts (< 7 days old) are briefly reviewed by a maintainer first.
