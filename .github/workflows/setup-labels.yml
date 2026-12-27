@@ -1,0 +1,44 @@
+name: Setup Labels
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Create Labels
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const labels = [
+              { name: 'invite me to the community', color: '0078D7', description: 'Trigger for auto-invitations' },
+              { name: 'invited', color: '28A745', description: 'User has been successfully invited' },
+              { name: 'invite-failed', color: 'D73A49', description: 'Onboarding invitation failed' },
+              { name: 'needs-review', color: 'FBCA04', description: 'New account awaiting maintainer review' },
+              { name: 'approved', color: '0E8A16', description: 'Approved by a maintainer to send invite' }
+            ];
+
+            for (const label of labels) {
+              try {
+                await github.rest.issues.createLabel({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  name: label.name,
+                  color: label.color,
+                  description: label.description
+                });
+                console.log(`Created label: ${label.name}`);
+              } catch (error) {
+                // Status 422 means the label already exists
+                if (error.status === 422) {
+                  console.log(`Label already exists: ${label.name}`);
+                } else {
+                  console.error(`Failed to create label ${label.name}:`, error);
+                }
+              }
+            }

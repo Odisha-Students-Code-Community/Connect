@@ -1,0 +1,38 @@
+name: Invitation to Odisha Students Code Community (OSCC)
+description: Request an invitation to join the official OSCC GitHub Organization
+title: "Please invite me to the Odisha Students Code Community Organization"
+labels: [invite me to the community]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name / Nickname
+      placeholder: Enter your name
+    validations:
+      required: true
+  - type: input
+    id: college
+    attributes:
+      label: College / Institution
+      placeholder: e.g. OUTR, VSSUT, CET, Ravenshaw, Polytechnic, etc.
+    validations:
+      required: false
+  - type: textarea
+    id: interests
+    attributes:
+      label: What are your technical interests?
+      placeholder: e.g. Web development, Python, Git, UI/UX, AI, Mobile apps
+    validations:
+      required: false
+  - type: checkboxes
+    id: code_of_conduct
+    attributes:
+      label: Community Agreement
+      options:
+        - label: I have read and agree to follow the [OSCC Code of Conduct](https://github.com/Odisha-Students-Code-Community/Connect/blob/main/CODE_OF_CONDUCT.md).
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        Welcome to **Odisha Students Code Community (OSCC)** ❤️!
+        Once you submit this issue, our bot will send an invitation to your GitHub account (and add you to the `contributors` team) and close this issue. Brand-new GitHub accounts (< 7 days old) are briefly reviewed by a maintainer first.
